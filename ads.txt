@@ -1,0 +1,4 @@
+seconds=12
+show=0
+before=
+last=0
