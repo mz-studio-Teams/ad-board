@@ -1,4 +1,4 @@
 seconds=12
-show=0
-before=
-last=0
+show=1
+before=0
+last=1
